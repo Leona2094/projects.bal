@@ -1,0 +1,57 @@
+[
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/Debug/ti_msp_dl_config.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/Hardware/encoder.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/Hardware/key.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/Hardware/led.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/Hardware/motor.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/MPU6050/bsp_mpu6050.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/MPU6050/inv_mpu.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/MPU6050/inv_mpu_dmp_motion_driver.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/main.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/Hardware/board.c"
+   },
+   {
+      "directory" : "C:/Users/Dst/workspace_ccstheia/diansai/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/Dst/workspace_ccstheia/diansai\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/MPU6050\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Hardware\" -I\"C:/Users/Dst/workspace_ccstheia/diansai/Debug\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_01_00_03/source\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"C:/ti/ccstheia141/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/Dst/workspace_ccstheia/diansai/MPU6050/board.c"
+   }
+]
